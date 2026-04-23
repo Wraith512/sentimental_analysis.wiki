@@ -7,6 +7,7 @@
 | Name | Roll No | GitHub |
 |------|---------|--------|
 | [Samar Rai] | [2404886] | [@Wraith512](https://github.com/Wraith512) |
+| [Atharva Phale] | [2406890] | [@Luvkick-2498](https://github.com/Luvkick-2498) |
  
 ---
  
